@@ -285,7 +285,7 @@ public static class KCFC_Settings
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneCraftFromContainers] reading settings.txt failed, using defaults: " + ex.Message);
+            KLog.Error("[KitsuneCraftFromContainers] reading settings.txt failed, using defaults: " + ex.Message);
         }
     }
 }
