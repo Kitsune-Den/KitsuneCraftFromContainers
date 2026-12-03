@@ -86,7 +86,7 @@ public class KCFC_RecipeListPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneCraftFromContainers] adding containers to the recipe list failed: " + ex);
+            KLog.Error("[KitsuneCraftFromContainers] adding containers to the recipe list failed: " + ex);
         }
     }
 }

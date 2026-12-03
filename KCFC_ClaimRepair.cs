@@ -402,7 +402,7 @@ public class KCFC_ClaimRepairActivatePatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneCraftFromContainers] starting a claim repair failed: " + ex);
+            KLog.Error("[KitsuneCraftFromContainers] starting a claim repair failed: " + ex);
         }
         __result = true;
         return false;

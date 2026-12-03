@@ -272,7 +272,7 @@ public class KCFC_ServerInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneCraftFromContainers] handling '" + cmd + "' failed: " + ex);
+            KLog.Error("[KitsuneCraftFromContainers] handling '" + cmd + "' failed: " + ex);
         }
         return false;
     }
@@ -296,7 +296,7 @@ public class KCFC_ClientInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneCraftFromContainers] handling '" + lines[0] + "' failed: " + ex);
+            KLog.Error("[KitsuneCraftFromContainers] handling '" + lines[0] + "' failed: " + ex);
         }
         return false;
     }
